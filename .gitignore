@@ -1,0 +1,14 @@
+*.pem
+.env
+*.log
+logs/
+backups/
+*.tar.gz
+*.pem
+*.key
+.env
+*.log
+logs/
+backups/
+evidence/
+*.tar.gz
